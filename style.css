@@ -1,0 +1,77 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+}
+
+body {
+  font-family: sans-serif;
+  background: url('assets/bg.jpg') no-repeat center center fixed;
+  background-size: cover;
+}
+
+#gameArea {
+  position: relative;
+  width: 800px;
+  height: 100vh;
+  margin: 0 auto;
+  border: 2px solid white;
+  overflow: hidden;
+}
+
+#santa {
+  position: absolute;
+  bottom: 20px;
+  width: 50px;
+  height: 50px;
+  background: url('assets/santa.png') no-repeat center center;
+  background-size: cover;
+}
+
+.chimney {
+  position: absolute;
+  top: -40px;
+  width: 40px;
+  height: 40px;
+  background: url('assets/chimney.png') no-repeat center center;
+  background-size: cover;
+  transform: rotate(180deg);
+  transform-origin: center;
+  opacity: 1;
+  transition: opacity 200ms linear;
+}
+
+.gift {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background: url('assets/gift.png') no-repeat center center;
+  background-size: cover;
+}
+
+#score, #timer {
+  position: absolute;
+  top: 10px;
+  font-size: 24px;
+  color: white;
+}
+#timer { right: 10px; }
+#score { left: 10px; }
+
+#bravoMessage {
+  position: absolute;
+  top: 50px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 32px;
+  font-weight: 700;
+  color: white;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 200ms linear;
+}
+
